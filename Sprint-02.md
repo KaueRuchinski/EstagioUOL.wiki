@@ -23,3 +23,18 @@
 
 - [Cenários](https://github.com/KaueRuchinski/EstagioUOL/blob/623726a0fe99dc2f0ed8f150b3ed752272bae268/Sprint2/cenarios.md)
 - [Resultados](https://github.com/KaueRuchinski/EstagioUOL/blob/623726a0fe99dc2f0ed8f150b3ed752272bae268/Sprint2/resultadosCT.md)
+
+## Nessa sprint foram abordados os conteúdos:
+
+- User Stories & Issues.
+- Conceitos básicos para testes de API.
+- Testes Estáticos.
+- Tipos de erros comuns.
+- Validações em APIs.
+- Boas práticas.
+- Planejamento de testes.
+- Cobertura de testes.
+- Análise de testes.
+- Mapas mentais e testes.
+- Introdução ao Postman.
+- Ferramentas de apoio ao QA
